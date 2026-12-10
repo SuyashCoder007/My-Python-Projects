@@ -1,2 +1,2 @@
 Hello
-This is my Python project to calculate a person's body mass index (BMI).
+- This is my Python project to calculate a person's body mass index (BMI).
