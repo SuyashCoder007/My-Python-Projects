@@ -1,4 +1,4 @@
-names = "Suyash", "Shivaansh"
+names = "Suyash", "The Coder"
 print(names[0:6])
 print("This is called string slicing.")
 print(len(names))
