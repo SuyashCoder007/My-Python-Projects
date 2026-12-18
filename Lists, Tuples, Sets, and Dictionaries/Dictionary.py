@@ -1,17 +1,17 @@
 #Making and understanding a dictionary
 #Dictinaries are ordered, from Python version '3.7'. Before that, dictionaries were unordered.
 dic = {
-    "Suyash": "Great man",
+    "Suyash": "The Coder",
     "Spoon": "Non-living thing"
     }
 print(type(dic))
 print(dic)
 #Ways to access dictionary items
 #Way 1(It throws an error if the key is not in the dictionary:
-info = {"Name": "Suyash", "Class": 6, "Roll number": 1}
+info = {"Name": "Suyash", "CurrentLanguage": "Python"}
 print(info['Name'])
 #Way 2(It prints 'None' if the key is not in the dictionary:
-print(info.get('Class'))
+print(info.get('CurrentLanguage'))
 #Acessing multiple values
 #Way 1:
 print(info.keys())
@@ -21,8 +21,8 @@ for key in info:
 #To print only the values of dictionaries
 print(info.values())
 #To print key-values by iterating
-############for key, value in info:
-############    print(f"The value corresponding to the key {key}is {value}.") #This is not happening.
+for key, value in info:
+    print(f"The value corresponding to the key {key}is {value}.") #This is not happening.
 #To print key-value pairs using print
-dic1 = {"Suyash": "Kumar Singh", "Shivaansh": "Shekhar Tripathi", "Viraj": "Singh", "Yash": "Raj"}
+dic1 = {"Suyash": "The Coder"}
 print(dic1.items())
