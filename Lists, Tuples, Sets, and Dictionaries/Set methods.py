@@ -17,22 +17,22 @@ print(citiesintersection)
 cities.intersection_update(cities2)
 print(cities)
 #To make a set contain only the items which are not "intersection items"
-people = {"Shubham", "Suyash", "Ranjay"}
-morepeople = {"Shubham", "Sujatha", "Viraj"}
-people.symmetric_difference_update(morepeople)
-print(people)
-#To print the items which are not intersection items
-people1 = {"Malishka", "Yash", "Shubham"}
-totalpeople = morepeople.symmetric_difference(people1)
-print(totalpeople)
-#To print the items of a set which is present only in the first set
-fruits = {"Mango", "Apple", "Banana", "Grapes", "Pineapple"}
-fruits2 = {"Apple", "Berry"}
-fruits3 = fruits.difference(fruits2)
-print(fruits3)
-#To update the set with the items that are presnt only in it
-fruits.difference_update(fruits2)
+fruits = {"Mango", "Apple", "Banana"}
+fruits2 = {"Pineapple", "Watermelon", "Papaya"}
+fruits.symmetric_difference_update(fruits2)
 print(fruits)
+#To print the items which are not intersection items
+fruits3 = {"Custard Apple", "Grapes", "Guava"}
+totalfruits = fruits2.symmetric_difference(fruits3)
+print(totalfruits)
+#To print the items of a set which is present only in the first set
+veg = {"Potato", "Tomato", "Cucumber"}
+veg2 = {"Peas", "Cucumber"}
+veg3 = fruits.difference(fruits2)
+print(veg3)
+#To update the set with the items that are presnt only in it
+veg.difference_update(veg2)
+print(veg)
 #Methods to manipulate sets
 #To check if items of a given set are not` present in another set
 fruits4 = {"Raspberry", "Berry", "Watermelon", "Tomato"}
@@ -63,9 +63,9 @@ del num
 #To delete all the elements of a set, but not the set
 num2 = {98, 78, 4, 56, 23}
 num2.clear()
-#To check whether an ktem is present in a set
-friends = {"Janvi", "Yash", "Viraj", 'Malishka', "Shivaansh", "Reyaansh", "Aryan", "Hardik", "Virat", "Shivang"}
-if "Janvi" in friends:
-    print("Janvi shouldn't be here, but she is.")
+#To check whether an item is present in a set
+sports = {"Cricket", "Basketball", "Football"}
+if "cricket" in sports:
+    print("We can play cricket!")
 else:
-    print("Janvi is not here, which is good.")
+    print("We cannot play cricket.")
